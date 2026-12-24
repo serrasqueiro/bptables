@@ -1,0 +1,7 @@
+# Custom
+/docs/listaiban.xls
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
