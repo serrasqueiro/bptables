@@ -11,7 +11,7 @@ import xlibre
 
 def main():
     """ Main script """
-    do_output("/tmp/tables-pt/agencias.tsv")
+    do_output("tables-pt/agencias.tsv")
 
 
 def do_output(outname):
@@ -56,6 +56,8 @@ def reader(path: str = ""):
         if not astr:
             continue
         if astr.startswith("(1)"):
+            break
+        if "The same IBAN Bank Identifier may be used by different" in astr:
             break
         key = items[1]
         if key in dct:
